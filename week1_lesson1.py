@@ -13,6 +13,6 @@ print(f"intensity ratio at {d2} cm: {intensity_ratio:.3f}")
 #exercise 3: decay
 initial_activity_mbq = 0.67
 half_time_d = 8.0252
-time_d = 3
+time_d = 2
 activity = initial_activity_mbq * math.exp(-math.log(2)*time_d/half_time_d)
 print(f"the activity of I-131 with initial activity {initial_activity_mbq} MBq after {time_d} days is {activity: .3f} MBq")
