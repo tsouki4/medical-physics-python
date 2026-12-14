@@ -1,0 +1,1 @@
+print("Medical physics environment ready")
