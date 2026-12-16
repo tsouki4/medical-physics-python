@@ -1,0 +1,13 @@
+{
+    "linac_model": "Elekta Versa HD",
+    "baseline_cgy": 100.0,
+    "calibration_factors": {
+        "6MV": 1.002,
+        "10MV": 0.998,
+        "15MV": 1.005
+    },
+    "tolerances_pct": {
+        "warning": 2.0,
+        "fail": 3.0
+    }
+}

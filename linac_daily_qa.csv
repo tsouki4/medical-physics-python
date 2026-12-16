@@ -1,0 +1,4 @@
+date,energy,output_cgy,status
+2026-12-14,6MV,100.3,PASS
+2026-12-15,6MV,102.4,WARNING
+2026-12-16,6MV,99.8,PASS
