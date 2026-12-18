@@ -1,0 +1,6 @@
+{
+    "machine": "Elekta Versa HD",
+    "energy": "6 MV",
+    "baseline_cgy": 100.0,
+    "tolerance_pct": 2.0
+}
